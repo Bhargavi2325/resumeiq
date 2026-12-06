@@ -1,0 +1,25 @@
+Alex Morgan
+Software Engineer
+
+EXPERIENCE
+Software Engineer, Northstar Labs (2023-Present)
+- Built a React and TypeScript dashboard with REST API integrations
+- Developed Python FastAPI services and PostgreSQL database queries
+- Collaborated with product and design teams to ship customer-facing features
+- Led weekly code reviews and documented API contracts
+
+Software Engineering Intern, DataFrame Inc. (2022-2023)
+- Created SQL reports and automated CSV data workflows
+- Worked with Docker and Git in a Linux development environment
+
+PROJECTS
+Inventory Intelligence
+- Developed a React application using Python FastAPI and PostgreSQL
+- Implemented JWT authentication and REST API endpoints
+- Deployed the application with Docker
+
+EDUCATION
+Bachelor of Science in Computer Science
+
+SKILLS
+Python, JavaScript, TypeScript, React, FastAPI, PostgreSQL, SQL, Docker, Git, REST APIs

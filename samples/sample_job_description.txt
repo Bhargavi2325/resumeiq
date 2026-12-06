@@ -1,0 +1,22 @@
+We are hiring a Senior Full-Stack Engineer.
+
+Required:
+- 4+ years of professional software engineering experience
+- Strong proficiency in React, TypeScript, Python, and FastAPI
+- Experience with PostgreSQL, REST APIs, Docker, Git, and CI/CD
+- Ability to translate product requirements into practical implementations
+- Strong communication and collaboration skills
+
+Preferred:
+- AWS or Azure experience
+- Kubernetes experience
+- Experience with technical mentoring and leadership
+
+Education:
+- Bachelor's degree in Computer Science or related field preferred
+
+Responsibilities:
+- Build scalable web applications
+- Review code and mentor engineers
+- Design APIs and database schemas
+- Communicate tradeoffs with technical and non-technical stakeholders
